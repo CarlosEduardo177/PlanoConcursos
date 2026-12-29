@@ -23,6 +23,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import br.com.planoconcursos.*
+import br.com.planoconcursos.R
 import br.com.planoconcursos.data.*
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
